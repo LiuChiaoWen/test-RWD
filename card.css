@@ -1,0 +1,46 @@
+.container {
+  max-width: 1000px;
+  margin: 100px auto;
+  background-color: #aaa;
+  padding: 0 20px;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card {
+  padding: 20px;
+  background-color: #ffa;
+
+  box-sizing: border-box;
+}
+
+.card-img img {
+  width: 100%;
+  object-fit: cover;
+}
+
+
+/*手機*/
+@media screen and (max-width: 767px) {
+  .card {
+    width: 100%;
+  }
+}
+
+/*平板*/
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .card {
+    width: calc((100% - 10px) / 2);
+  }
+}
+
+
+/*電腦*/
+@media screen and (min-width:1024px){
+  .card {
+    width: calc((100% - 20px) / 3);
+  }
+
+}
